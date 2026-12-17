@@ -6,10 +6,9 @@ This repository holds two Jupyter notebooks that clean a diabetes screening data
 
 | File | Description |
 |---|---|
-| `25048761_chatgpt.ipynb` | ChatGPT-built classifier pipeline |
-| `25048761_claude.ipynb` | Claude-built classifier pipeline |
-| `MLNN_assignment_data_2026A.xlsx` | The dataset |
-| `requirements.txt` | Python dependencies |
+| `25048761_chatgpt_code.ipynb` | ChatGPT-built classifier pipeline |
+| `25048761_claude_code.ipynb` | Claude-built classifier pipeline |
+
 
 ## What the code does
 
